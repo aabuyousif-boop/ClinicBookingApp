@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- الألوان الرئيسية للتطبيق -->
+    <color name="primary_blue">#0D6EFD</color>
+    <color name="primary_dark">#084298</color>
+    <color name="accent_teal">#20C997</color>
+
+    <!-- الخلفيات والبطاقات -->
+    <color name="background_light">#F8F9FA</color>
+    <color name="surface_white">#FFFFFF</color>
+
+    <!-- النصوص -->
+    <color name="text_primary">#1E293B</color>
+    <color name="text_secondary">#64748B</color>
+
+    <!-- ألوان حالات المواعيد -->
+    <color name="status_pending_bg">#FFF3CD</color>
+    <color name="status_pending_text">#856404</color>
+    <color name="status_confirmed_bg">#D1E7DD</color>
+    <color name="status_confirmed_text">#0F5132</color>
+    <color name="status_cancelled_bg">#F8D7DA</color>
+    <color name="status_cancelled_text">#842029</color>
+    <color name="status_completed_bg">#E0F2FE</color>
+    <color name="status_completed_text">#0369A1</color>
+</resources>

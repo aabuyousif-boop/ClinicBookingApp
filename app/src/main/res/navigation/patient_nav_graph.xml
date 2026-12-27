@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/patient_nav_graph"
+    app:startDestination="@id/patientHomeFragment">
+
+    <fragment
+        android:id="@+id/patientHomeFragment"
+        android:name="com.alaa.description.PatientHomeFragment"
+        android:label="الرئيسية" />
+
+    <fragment
+        android:id="@+id/doctorsListFragment"
+        android:name="com.alaa.description.DoctorsListFragment"
+        android:label="الأطباء" />
+
+    <fragment
+        android:id="@+id/myAppointmentsFragment"
+        android:name="com.alaa.description.MyAppointmentsFragment"
+        android:label="مواعيدي" />
+
+    <fragment
+        android:id="@+id/patientProfileFragment"
+        android:name="com.alaa.description.PatientProfileFragment"
+        android:label="حسابي" />
+
+    <fragment
+        android:id="@+id/doctorDetailsFragment"
+        android:name="com.alaa.description.DoctorDetailsFragment"
+        android:label="تفاصيل الطبيب" />
+
+    <fragment
+        android:id="@+id/bookAppointmentFragment"
+        android:name="com.alaa.description.BookAppointmentFragment"
+        android:label="حجز موعد" />
+
+    <fragment
+        android:id="@+id/bookingConfirmationFragment"
+        android:name="com.alaa.description.BookingConfirmationFragment"
+        android:label="تأكيد الحجز" />
+
+    <fragment
+        android:id="@+id/appointmentDetailsFragment"
+        android:name="com.alaa.description.AppointmentDetailsFragment"
+        android:label="تفاصيل الموعد" />
+
+    <fragment
+        android:id="@+id/rateDoctorFragment"
+        android:name="com.alaa.description.RateDoctorFragment"
+        android:label="تقييم الطبيب" />
+
+    <fragment
+        android:id="@+id/notificationsFragment"
+        android:name="com.alaa.description.NotificationsFragment"
+        android:label="الإشعارات" />
+
+    <fragment
+        android:id="@+id/allSpecialtiesFragment"
+        android:name="com.alaa.description.AllSpecialtiesFragment"
+        android:label="جميع التخصصات" />
+</navigation>

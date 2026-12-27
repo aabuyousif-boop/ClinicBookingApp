@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "509970501968",
+    "project_id": "clinicbookingapp-bdf96",
+    "storage_bucket": "clinicbookingapp-bdf96.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:509970501968:android:c89d95a36e6b18066b1c55",
+        "android_client_info": {
+          "package_name": "com.alaa.description"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCT84EJykncsfnc1BlYhcLDTfESFLCg-b0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
