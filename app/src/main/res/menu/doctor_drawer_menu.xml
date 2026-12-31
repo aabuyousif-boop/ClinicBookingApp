@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/drawer_dashboard"
+        android:title="Dashboard" />
+
+    <item
+        android:id="@+id/drawer_schedule"
+        android:title="Working Schedule" />
+
+    <item
+        android:id="@+id/drawer_days_off"
+        android:title="Days Off" />
+
+    <item
+        android:id="@+id/drawer_history"
+        android:title="Appointment History" />
+
+    <item
+        android:id="@+id/drawer_notifications"
+        android:title="Notifications" />
+
+    <item
+        android:id="@+id/drawer_settings"
+        android:title="Settings" />
+
+</menu>

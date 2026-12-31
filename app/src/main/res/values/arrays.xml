@@ -1,0 +1,9 @@
+
+<resources>
+    <string-array name="slot_durations">
+        <item>15 minutes</item>
+        <item>20 minutes</item>
+        <item>30 minutes</item>
+        <item>60 minutes</item>
+    </string-array>
+</resources>

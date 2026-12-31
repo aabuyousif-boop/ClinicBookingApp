@@ -1,0 +1,211 @@
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F4F8FC"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+        <TextView
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="#55B3EB"
+            android:gravity="center"
+            android:text="✚"
+            android:layout_marginStart="130dp"
+            android:textColor="#FFFFFF"
+            android:textSize="30sp" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Doctor Registration"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:textColor="#183B56"
+            android:layout_marginTop="14dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Create your professional account"
+            android:textSize="13sp"
+            android:textColor="#8293A3"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="18dp"/>
+
+        <!-- Personal Information -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Personal Information"
+            android:textColor="#2878A8"
+            android:textStyle="bold"
+            android:textSize="19sp"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/etDoctorName"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Full Name"
+            android:padding="12dp"
+            android:textSize="14sp"
+            android:singleLine="true"
+            android:background="@drawable/signup_input_bg"/>
+
+        <EditText
+            android:id="@+id/etDoctorEmail"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Email Address"
+            android:inputType="textEmailAddress"
+            android:padding="12dp"
+            android:textSize="14sp"
+            android:singleLine="true"
+            android:layout_marginTop="9dp"
+            android:background="@drawable/signup_input_bg"/>
+
+        <EditText
+            android:id="@+id/etDoctorPassword"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Password"
+            android:inputType="textPassword"
+            android:padding="12dp"
+            android:textSize="14sp"
+            android:singleLine="true"
+            android:layout_marginTop="9dp"
+            android:background="@drawable/signup_input_bg"/>
+
+        <EditText
+            android:id="@+id/etDoctorPhone"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Phone Number"
+            android:inputType="phone"
+            android:padding="12dp"
+            android:textSize="14sp"
+            android:singleLine="true"
+            android:layout_marginTop="9dp"
+            android:background="@drawable/signup_input_bg"/>
+        <!-- Doctor Profile Photo -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Profile Photo"
+            android:textColor="#2878A8"
+            android:textStyle="bold"
+            android:textSize="19sp"
+            android:layout_marginTop="18dp"
+            android:layout_marginBottom="8dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="15dp"
+            android:background="@drawable/signup_input_bg">
+
+            <ImageView
+                android:id="@+id/ivDoctorPhoto"
+                android:layout_width="105dp"
+                android:layout_height="105dp"
+                android:background="#DCEBFF"
+                android:scaleType="centerCrop"
+                android:src="@android:drawable/ic_menu_camera"
+                android:contentDescription="Doctor profile photo"/>
+
+            <Button
+                android:id="@+id/btnChooseDoctorPhoto"
+                android:layout_width="wrap_content"
+                android:layout_height="45dp"
+                android:text="Choose Photo"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#1F9ADE"
+                android:layout_marginTop="10dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Upload a professional profile photo"
+                android:textColor="#8293A3"
+                android:textSize="12sp"
+                android:layout_marginTop="5dp"/>
+
+        </LinearLayout>
+
+        <!-- Clinic Information -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Clinic Information"
+            android:textColor="#2878A8"
+            android:textStyle="bold"
+            android:textSize="19sp"
+            android:layout_marginTop="18dp"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/etDoctorSpecialty"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Medical Specialty"
+            android:padding="12dp"
+            android:textSize="14sp"
+            android:singleLine="true"
+            android:layout_marginBottom="9dp"
+            android:background="@drawable/signup_input_bg"/>
+
+        <EditText
+            android:id="@+id/etClinicName"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Clinic Name"
+            android:padding="12dp"
+            android:textSize="14sp"
+            android:singleLine="true"
+            android:layout_marginBottom="9dp"
+            android:background="@drawable/signup_input_bg"/>
+
+        <EditText
+            android:id="@+id/etClinicAddress"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Clinic Address"
+            android:padding="12dp"
+            android:textSize="14sp"
+            android:singleLine="true"
+            android:background="@drawable/signup_input_bg"/>
+
+        <Button
+            android:id="@+id/btnDoctorSignUp"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="Create Account"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:backgroundTint="#1F9ADE"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:id="@+id/tvDoctorLogin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Already have an account? Login"
+            android:textColor="#2878A8"
+            android:textSize="13sp"
+            android:gravity="center"
+            android:padding="12dp"/>
+
+    </LinearLayout>
+</ScrollView>
