@@ -1,0 +1,323 @@
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F7FC"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <!-- Header -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="My Profile"
+            android:textColor="#24485A"
+            android:textSize="24sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Manage your professional information"
+            android:textColor="#82919B"
+            android:textSize="13sp"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="18dp"/>
+
+        <!-- Profile Photo Card -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="18dp"
+            app:cardElevation="2dp"
+            app:cardBackgroundColor="#FFFFFF">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="22dp">
+
+                <ImageView
+                    android:id="@+id/ivProfileDoctor"
+                    android:layout_width="110dp"
+                    android:layout_height="110dp"
+                    android:background="#DCEAF1"
+                    android:src="@android:drawable/ic_menu_camera"
+                    android:scaleType="centerCrop"
+                    android:contentDescription="Doctor profile photo"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Doctor Name"
+                    android:textColor="#24485A"
+                    android:textSize="19sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="12dp"/>
+
+                <TextView
+                    android:id="@+id/tvProfileSpecialty"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Medical Specialty"
+                    android:textColor="#2F83A8"
+                    android:textSize="14sp"
+                    android:layout_marginTop="4dp"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnChangeProfilePhoto"
+                    android:layout_width="wrap_content"
+                    android:layout_height="42dp"
+                    android:text="Change Photo"
+                    android:textColor="#2F83A8"
+                    android:textSize="12sp"
+                    app:icon="@android:drawable/ic_menu_camera"
+                    app:iconTint="#2F83A8"
+                    app:backgroundTint="#EAF4F8"
+                    app:cornerRadius="12dp"
+                    android:layout_marginTop="12dp"/>
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Personal Information -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Personal Information"
+            android:textColor="#24485A"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:layout_marginTop="22dp"
+            android:layout_marginBottom="10dp"/>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="1dp"
+            app:cardBackgroundColor="#FFFFFF">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="14dp">
+
+                <!-- Name -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Full Name"
+                    android:textColor="#82919B"
+                    android:textSize="12sp"/>
+
+                <EditText
+                    android:id="@+id/etProfileName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Enter your name"
+                    android:inputType="textPersonName"
+                    android:textColor="#24485A"
+                    android:textSize="14sp"
+                    android:drawableEnd="@android:drawable/ic_menu_edit"
+                    android:drawableTint="#2F83A8"
+                    android:backgroundTint="#DCE5EA"/>
+
+                <!-- Email -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Email Address"
+                    android:textColor="#82919B"
+                    android:textSize="12sp"
+                    android:layout_marginTop="12dp"/>
+
+                <EditText
+                    android:id="@+id/etProfileEmail"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Email address"
+                    android:inputType="textEmailAddress"
+                    android:textColor="#24485A"
+                    android:textSize="14sp"
+                    android:drawableEnd="@android:drawable/ic_menu_edit"
+                    android:drawableTint="#2F83A8"
+                    android:backgroundTint="#DCE5EA"/>
+
+                <!-- Phone -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Phone Number"
+                    android:textColor="#82919B"
+                    android:textSize="12sp"
+                    android:layout_marginTop="12dp"/>
+
+                <EditText
+                    android:id="@+id/etProfilePhone"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Phone number"
+                    android:inputType="phone"
+                    android:textColor="#24485A"
+                    android:textSize="14sp"
+                    android:drawableEnd="@android:drawable/ic_menu_edit"
+                    android:drawableTint="#2F83A8"
+                    android:backgroundTint="#DCE5EA"/>
+
+                <!-- Specialty -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Specialty"
+                    android:textColor="#82919B"
+                    android:textSize="12sp"
+                    android:layout_marginTop="12dp"/>
+
+                <EditText
+                    android:id="@+id/etProfileSpecialty"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Your specialty"
+                    android:inputType="textCapWords"
+                    android:textColor="#24485A"
+                    android:textSize="14sp"
+                    android:drawableEnd="@android:drawable/ic_menu_edit"
+                    android:drawableTint="#2F83A8"
+                    android:backgroundTint="#DCE5EA"/>
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Clinic Information -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Clinic Information"
+            android:textColor="#24485A"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:layout_marginTop="22dp"
+            android:layout_marginBottom="10dp"/>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="1dp"
+            app:cardBackgroundColor="#FFFFFF">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="14dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Clinic Name"
+                    android:textColor="#82919B"
+                    android:textSize="12sp"/>
+
+                <EditText
+                    android:id="@+id/etProfileClinicName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Clinic name"
+                    android:inputType="textCapWords"
+                    android:textColor="#24485A"
+                    android:textSize="14sp"
+                    android:drawableEnd="@android:drawable/ic_menu_edit"
+                    android:drawableTint="#2F83A8"
+                    android:backgroundTint="#DCE5EA"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Clinic Address"
+                    android:textColor="#82919B"
+                    android:textSize="12sp"
+                    android:layout_marginTop="12dp"/>
+
+                <EditText
+                    android:id="@+id/etProfileClinicAddress"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Clinic address"
+                    android:inputType="textPostalAddress"
+                    android:textColor="#24485A"
+                    android:textSize="14sp"
+                    android:drawableEnd="@android:drawable/ic_menu_edit"
+                    android:drawableTint="#2F83A8"
+                    android:backgroundTint="#DCE5EA"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Consultation Fee"
+                    android:textColor="#82919B"
+                    android:textSize="12sp"
+                    android:layout_marginTop="12dp"/>
+
+                <EditText
+                    android:id="@+id/etProfileFee"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Enter consultation fee"
+                    android:inputType="numberDecimal"
+                    android:textColor="#24485A"
+                    android:textSize="14sp"
+                    android:drawableEnd="@android:drawable/ic_menu_edit"
+                    android:drawableTint="#2F83A8"
+                    android:backgroundTint="#DCE5EA"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="About Doctor"
+                    android:textColor="#82919B"
+                    android:textSize="12sp"
+                    android:layout_marginTop="12dp"/>
+
+                <EditText
+                    android:id="@+id/etProfileBio"
+                    android:layout_width="match_parent"
+                    android:layout_height="100dp"
+                    android:hint="Write a short description..."
+                    android:gravity="top"
+                    android:inputType="textMultiLine"
+                    android:textColor="#24485A"
+                    android:textSize="14sp"
+                    android:drawableEnd="@android:drawable/ic_menu_edit"
+                    android:drawableTint="#2F83A8"
+                    android:backgroundTint="#DCE5EA"/>
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Save Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSaveDoctorProfile"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="22dp"
+            android:layout_marginBottom="20dp"
+            android:text="Save Changes"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            app:backgroundTint="#2F83A8"
+            app:cornerRadius="14dp"/>
+
+    </LinearLayout>
+</ScrollView>

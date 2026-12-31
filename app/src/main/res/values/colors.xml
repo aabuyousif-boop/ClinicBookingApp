@@ -22,4 +22,7 @@
     <color name="status_cancelled_text">#842029</color>
     <color name="status_completed_bg">#E0F2FE</color>
     <color name="status_completed_text">#0369A1</color>
+
+//الوان الدكتور
+    <color name="history_filter_text">#526B79</color>
 </resources>
